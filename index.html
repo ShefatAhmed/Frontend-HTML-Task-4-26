@@ -3,13 +3,76 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pesso Navbar</title>
     <link rel="stylesheet" href="style.css" />
-    <title>Task HTML CSS</title>
   </head>
-  <body class="body">
-    <!-- Navbar -->
-    <div class="nav"></div>
-    <!-- Banner -->
-    <div class="banner"></div>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="#"
+          ><img src="https://i.ibb.co.com/35KVzZmT/1.png" alt="logo"
+        /></a>
+      </div>
+
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="#">Pricelists</a></li>
+        <li><a href="#">Buy and sell board</a></li>
+        <li><a href="#">Services</a></li>
+        <li class="last-nav-item"><a href="#">Online Advertising</a></li>
+
+        <li class="mobile-only auth-mobile">
+          <a href="#">Sign in</a>
+          <span class="divider">|</span>
+          <a href="#">Register</a>
+        </li>
+
+        <li class="mobile-only lang-mobile">
+          <div class="lang-toggle">
+            <i class="fa-solid fa-globe"></i>
+            <span class="current-lang">English</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <ul class="lang-dropdown">
+            <li data-lang="En">English</li>
+            <li data-lang="Fr">French</li>
+            <li data-lang="Es">Spanish</li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="nav-right">
+        <button class="purchase-btn">Purchase a subscription</button>
+        <div class="auth">
+          <a href="#">Sign in</a>
+          <span class="divider">|</span>
+          <a href="#">Register</a>
+        </div>
+        <div class="lang-container">
+          <div class="lang">
+            <i class="fa-solid fa-wheelchair"></i>
+            <div class="lang-toggle">
+              <span class="divider">|</span>
+              <span class="current-lang">En</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <ul class="lang-dropdown">
+              <li data-lang="En">En</li>
+              <li data-lang="Fr">Fr</li>
+              <li data-lang="Es">Es</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <script
+      src="https://kit.fontawesome.com/e4652de007.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="index.js"></script>
   </body>
 </html>
