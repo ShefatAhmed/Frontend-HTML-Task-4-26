@@ -1,4 +1,4 @@
-Frontend Task
+# Frontend Task
 
 A clean, modern, and fully responsive navigation bar built with semantic HTML5, CSS3, and Vanilla JavaScript. This project demonstrates responsive design principles without changing the core aesthetic across different devices.
 
